@@ -7,7 +7,7 @@
 <path d="M404 385V162H785M404 162L420 147H800" class="edge"/><path d="M785 162V189" class="edge"/><rect x="754" y="189" width="64" height="30" rx="5" class="part"/><circle cx="786" cy="208" r="8" class="detail"/>
 <path d="M786 220L611 410M786 220L970 410M786 220L400 404" class="dash"/>
 <path d="M178 366H242L275 421" class="flow"/><text x="63" y="342" class="label">01 INPUT TRAY</text><text x="63" y="365" class="small">Mixed small parts</text>
-<path d="M520 172V237L560 284" class="flow"/><text x="458" y="139" class="label">02 ARM</text><text x="462" y="163" class="small">Printable platform</text>
+<path d="M520 221V237L560 284" class="flow"/><text x="458" y="191" class="label">02 ARM</text><text x="462" y="214" class="small">Printable platform</text>
 <path d="M960 166H850L820 196" class="flow"/><text x="947" y="142" class="label">03 CAMERA</text><text x="947" y="165" class="small">Fixed overhead</text>
 <path d="M1050 340H972L919 420" class="flow"/><text x="905" y="312" class="label">04 LEARNING SHEET</text><text x="905" y="335" class="small">Six numbered cells</text>
 <rect x="63" y="565" width="238" height="35" rx="4" class="part"/><text x="78" y="588" class="small">SUPERVISED TEST AREA</text>
